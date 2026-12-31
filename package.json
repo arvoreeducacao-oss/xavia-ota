@@ -20,7 +20,7 @@
     "@emotion/react": "^11.13.3",
     "@emotion/styled": "^11.13.0",
     "@google-cloud/storage": "^7.15.2",
-    "@supabase/supabase-js": "^2.46.1",
+    "@supabase/supabase-js": "^2.121.0",
     "adm-zip": "^0.5.16",
     "form-data": "^4.0.6",
     "formidable": "^3.5.4",
